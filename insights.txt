@@ -1,0 +1,17 @@
+SMART ATTENDANCE TRACKER - INSIGHTS SUMMARY
+==============================================
+Total valid records analyzed : 92
+Total students             : 7
+Mean attendance (NumPy)    : 83.99%
+Std deviation (NumPy)      : 14.59%
+Lowest / Highest           : 60.00% / 100.00%
+Defaulters (< 75%)       : 2
+
+Course-wise Attendance:
+  - CS101: 81.25%
+  - EC101: 83.33%
+  - MA101: 80.00%
+
+Defaulters (Below 75%):
+  - S105 (Kaushik Shankar): 60.00%
+  - S103 (Aditya Chauhan): 66.67%
